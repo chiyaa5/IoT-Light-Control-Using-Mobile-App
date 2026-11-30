@@ -61,6 +61,8 @@ The system operates through a four-stage cloud-to-edge workflow:
 * **$220\,\Omega$ Resistor (Terminal 2)** $\rightarrow$ **LED Anode (`+`)**
 * **LED Cathode (`-`)** $\rightarrow$ **ESP32 `GND`**
 
+## 8.Wokwi simulation
+https://chiyaa5.github.io/IoT-Light-Control-Using-Mobile-App/
 ### Repository Structure
 ```text
 iot-light-control-blynk/
